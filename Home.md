@@ -1,1 +1,1 @@
-Welcome to the toberenamed wiki!
+Welcome to the wiki!
